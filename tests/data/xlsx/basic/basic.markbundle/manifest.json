@@ -1,0 +1,17 @@
+{
+  "source": "basic.xlsx",
+  "type": "xlsx",
+  "markdown_mode": "combined",
+  "sheets": [
+    {
+      "name": "Summary",
+      "sheet_file": "index.md",
+      "sheet_anchor": "sheet1"
+    },
+    {
+      "name": "Details",
+      "sheet_file": "index.md",
+      "sheet_anchor": "sheet2"
+    }
+  ]
+}

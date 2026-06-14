@@ -1,0 +1,24 @@
+{
+  "comments": [
+    {
+      "cell": "A1",
+      "text": "Resolved text",
+      "author": "Resolved User",
+      "id": "{comment-resolved}",
+      "person_id": "{person-resolved}",
+      "done": true,
+      "status": "resolved",
+      "created_at": "2026-06-01T10:00:00.00"
+    },
+    {
+      "cell": "B2",
+      "text": "Open text",
+      "author": "Open User",
+      "id": "{comment-open}",
+      "person_id": "{person-open}",
+      "done": false,
+      "status": "open",
+      "created_at": "2026-06-01T11:00:00.00"
+    }
+  ]
+}

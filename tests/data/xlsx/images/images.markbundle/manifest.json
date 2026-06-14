@@ -1,0 +1,12 @@
+{
+  "source": "images.xlsx",
+  "type": "xlsx",
+  "markdown_mode": "combined",
+  "sheets": [
+    {
+      "name": "Images",
+      "sheet_file": "index.md",
+      "sheet_anchor": "sheet1"
+    }
+  ]
+}

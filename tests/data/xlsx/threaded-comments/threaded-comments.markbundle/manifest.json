@@ -1,0 +1,13 @@
+{
+  "source": "threaded-comments.xlsx",
+  "type": "xlsx",
+  "markdown_mode": "combined",
+  "sheets": [
+    {
+      "name": "Threaded",
+      "sheet_file": "index.md",
+      "sheet_anchor": "sheet1",
+      "metadata_file": "metadata/Threaded.json"
+    }
+  ]
+}

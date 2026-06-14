@@ -1,0 +1,12 @@
+{
+  "source": "comments.xlsx",
+  "type": "xlsx",
+  "markdown_mode": "combined",
+  "sheets": [
+    {
+      "name": "Comments",
+      "sheet_file": "index.md",
+      "sheet_anchor": "sheet1"
+    }
+  ]
+}

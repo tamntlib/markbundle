@@ -1,0 +1,13 @@
+{
+  "source": "metadata.xlsx",
+  "type": "xlsx",
+  "markdown_mode": "combined",
+  "sheets": [
+    {
+      "name": "Metadata",
+      "sheet_file": "index.md",
+      "sheet_anchor": "sheet1",
+      "metadata_file": "metadata/Metadata.json"
+    }
+  ]
+}
